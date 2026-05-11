@@ -1,0 +1,29 @@
+# 🧑 Age & Gender Classification using Deep Learning
+
+## Overview
+A multi-task deep learning model that simultaneously predicts:
+- **Gender** → Binary classification (Male/Female)
+- **Age** → Regression (estimated age)
+
+## Dataset
+- UTKFace Dataset — 20,000+ labeled face images
+- Labels encoded in filename: Age_Gender_Race_Date.jpg
+
+## Model Architecture
+- Base: MobileNetV2 (Transfer Learning)
+- Two output heads:
+  - Gender head → Sigmoid (Binary classification)
+  - Age head → Linear (Regression)
+
+## Results
+| Task   | Metric   | Score  |
+|--------|----------|--------|
+| Gender | Accuracy | XX%    |
+| Age    | MAE      | X.X yrs|
+
+## Tech Stack
+Python · TensorFlow/Keras · OpenCV · NumPy · Matplotlib
+
+## How to Run
+pip install -r requirements.txt
+python src/predict.py --image sample.jpg
